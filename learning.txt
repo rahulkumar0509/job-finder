@@ -1,0 +1,2 @@
+dotnet 8 to 10 major changes I did for migration.
+what is the difference between dotnet 8 to 10 and c# language difference.

@@ -1,0 +1,3 @@
+user/bin/**/*.*
+user/obj/**/*.*
+user/user-ui/.vscode/*

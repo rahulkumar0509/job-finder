@@ -1,0 +1,28 @@
+Azure services
+====================================
+App Service, (PAAS) , fully managed
+Virtual machine (IAAS)
+Azure container services,
+Docker,
+Azure Blob service,
+Azure Service Bus 
+Microsoft Entra
+App registration for authentication, Identity provider.
+Azure functions
+Azure SQL Database , fully managed sql server.
+Azure API Management
+
+
+
+Dotnet features
+=====================================
+Entity Framework
+Docker
+Microservices
+Caching - Redis
+Design pattern
+
+
+Angular
+==============================
+Standalone components, 
